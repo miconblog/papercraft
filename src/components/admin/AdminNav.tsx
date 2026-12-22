@@ -22,6 +22,7 @@ import {
   Link2Icon,
   MessageSquareIcon,
   PenLineIcon,
+  TimerIcon,
 } from 'lucide-react';
 
 /** 화면을 늘리면 여기 한 줄만 더한다. */
@@ -32,6 +33,7 @@ const ITEMS = [
   { href: '/admin/posts', label: '블로그', icon: PenLineIcon },
   { href: '/admin/comments', label: '댓글', icon: MessageSquareIcon },
   { href: '/admin/mentions', label: '멘션', icon: AtSignIcon },
+  { href: '/admin/spin-records', label: '팽이 기록', icon: TimerIcon },
   { href: '/admin/share', label: '공유 링크', icon: Link2Icon },
 ] as const;
 

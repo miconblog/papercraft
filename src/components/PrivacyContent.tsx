@@ -18,7 +18,7 @@ import { SITE_TITLE } from '@/lib/site';
 export const PRIVACY_PAGE_OPEN = false;
 
 /** 고친 날. 내용을 바꾸면 함께 바꾼다. */
-const UPDATED = '2026년 9월 19일';
+const UPDATED = '2026년 12월 21일';
 const CONTACT = 'miconblog@gmail.com';
 
 const H2 = 'mt-10 text-xl font-bold tracking-tight';
@@ -32,8 +32,8 @@ export function PrivacyContent() {
 
       <p className="mt-6">
         {SITE_TITLE}은 회원 가입이 없고, 이름 · 연락처 같은 정보를 받지
-        않습니다. 어떤 게임이 쓰이는지 알기 위해 방문 통계를 모으고, 댓글을 쓰면
-        그 내용을 담습니다. 아래가 전부입니다.
+        않습니다. 어떤 게임이 쓰이는지 알기 위해 방문 통계를 모으고, 댓글이나
+        팽이 기록을 보내면 그 내용을 담습니다. 아래가 전부입니다.
       </p>
 
       <h2 className={H2}>1. 사이트가 직접 모으는 방문 통계</h2>
@@ -99,6 +99,22 @@ export function PrivacyContent() {
         공개합니다. 같은 사람이 짧은 시간에 여러 번 쓰는 것을 막으려고 1번의
         &quot;그날만 쓰는 방문자 표시&quot;를 함께 담습니다. 올린 댓글을 지우고
         싶으면 아래로 알려 주세요.
+      </p>
+
+      <h2 className={H2}>3-1. 팽이 기록</h2>
+      <p className="mt-3">
+        종이 팽이 랭킹에 기록을 보내면{' '}
+        <strong>
+          적은 이름 · 팽이 이름 · 잰 시간 · 유튜브 영상 주소 · 움직임 세기
+          곡선(숫자)
+        </strong>
+        을 담고, 영상을 확인한 뒤 공개합니다. 시간을 잴 때 고른{' '}
+        <strong>영상 파일은 이 사이트로 올라오지 않습니다</strong> — 브라우저
+        안에서만 재고 끝납니다. 증거 영상은 보낸 사람의 유튜브에 있고, 랭킹은 그
+        영상을 유튜브의 재생기로 보여 줍니다. 재생 단추를 누르기 전에는 유튜브에
+        아무것도 요청하지 않습니다. 도배를 막으려고 댓글과 같은 &quot;그날만
+        쓰는 방문자 표시&quot;를 함께 담습니다. 기록을 내리고 싶으면 유튜브
+        영상을 지우거나 아래로 알려 주세요.
       </p>
 
       <h2 className={H2}>4. 이 브라우저에만 남는 것</h2>

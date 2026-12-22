@@ -14,6 +14,7 @@ import baseball from '@/assets/games/baseball';
 import dotToDot from '@/assets/games/dot-to-dot';
 import golf from '@/assets/games/golf';
 import soccer from '@/assets/games/soccer';
+import spinningTop from '@/assets/games/spinning-top';
 import worldTour from '@/assets/games/world-tour';
 import yutNori from '@/assets/games/yut-nori';
 
@@ -24,6 +25,7 @@ const definitions: GameDefinitionInput[] = [
   yutNori,
   dotToDot,
   golf,
+  spinningTop,
 ];
 
 function registerAll(inputs: GameDefinitionInput[]): readonly GameDefinition[] {

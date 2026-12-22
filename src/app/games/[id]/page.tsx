@@ -11,7 +11,9 @@ import { JsonLd } from '@/components/JsonLd';
 import { MentionEndpoints } from '@/components/mentions/MentionEndpoints';
 import { MentionSection } from '@/components/mentions/MentionSection';
 import { ShareSection } from '@/components/share/ShareSection';
+import { RankingTeaser } from '@/components/spin/RankingTeaser';
 import { OPEN_GRAPH_BASE } from '@/lib/site';
+import { hasSpinRanking } from '@/lib/spin-records/input';
 import { breadcrumbLd, gameLd } from '@/lib/structured-data';
 
 type Params = { id: string };
@@ -82,12 +84,22 @@ export default async function EditGamePage({ params }: Props) {
         >
           ← 목록으로
         </Link>
-        <Link
-          href={`/games/${game.id}/rules`}
-          className="text-sm text-muted-foreground hover:underline"
-        >
-          {game.title} 게임 방법
-        </Link>
+        <span className="flex gap-4">
+          {hasSpinRanking(game.id) && (
+            <Link
+              href={`/games/${game.id}/ranking`}
+              className="text-sm text-muted-foreground hover:underline"
+            >
+              랭킹
+            </Link>
+          )}
+          <Link
+            href={`/games/${game.id}/rules`}
+            className="text-sm text-muted-foreground hover:underline"
+          >
+            {game.title} 게임 방법
+          </Link>
+        </span>
       </div>
       {/* 설명 문단은 여전히 두지 않는다(2026-09-06 사용자 요청 — "최대한
           간결하고 직관적으로"). 다만 끌어서 옮길 수 있다는 것만은 보지 않으면
@@ -111,6 +123,13 @@ export default async function EditGamePage({ params }: Props) {
           미리보기 위로 올리면 만들러 온 사람의 길을 막고, 미리보기는 이 화면에서
           폭을 전부 쓰는 물건이라 옆에 세울 자리도 없다. */}
       <div className="mt-10 space-y-10 border-t border-border pt-8">
+        {/* 기록 랭킹이 붙은 게임만(IDE-047). 댓글과 같이 저장소를 기다리므로
+            경계 뒤에 둔다. */}
+        {hasSpinRanking(game.id) && (
+          <Suspense fallback={null}>
+            <RankingTeaser gameId={game.id} />
+          </Suspense>
+        )}
         <ShareSection
           path={`/games/${game.id}`}
           title={game.title}
