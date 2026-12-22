@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { publishedPosts } from '@/lib/blog/posts';
 import { openGames } from '@/lib/games/open';
+import { hasSpinRanking } from '@/lib/spin-records/input';
 import { siteUrl } from '@/lib/site';
 
 /**
@@ -58,6 +59,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: 'monthly' as const,
         priority: 0.6,
       },
+      // 기록 랭킹이 붙은 게임만(IDE-047). 기록이 오를 때마다 바뀐다.
+      ...(hasSpinRanking(game.id)
+        ? [
+            {
+              url: `${base}/games/${game.id}/ranking`,
+              changeFrequency: 'daily' as const,
+              priority: 0.5,
+            },
+          ]
+        : []),
     ]),
     ...posts.map((post) => ({
       url: `${base}/blog/${post.slug}`,

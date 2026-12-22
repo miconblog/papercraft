@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 자동 생성 파일. 고치려면 src/assets/games/soccer/artwork/ 를 고치고 `npm run artwork` 를 돌린다. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="190mm" height="128mm" viewBox="0 0 190 128" font-family="Noto Sans KR">
+<title>종이 팽이 · 기록표</title>
+<g id="pc-art">
+<text x="8" y="13" font-size="5" dominant-baseline="central" font-weight="700" fill="#1a1a1a">팽이 기록표</text>
+<text x="182" y="13" font-size="2.8" dominant-baseline="central" text-anchor="end" fill="#6b7280">놓은 순간부터 원판이 바닥에 닿을 때까지 · 0.01초까지</text>
+<rect x="8" y="22" width="174" height="92" fill="none" stroke="#1a1a1a" stroke-width="0.5" />
+<g stroke="#6b7280" stroke-width="0.25">
+<line x1="44.358" y1="22" x2="44.358" y2="114" />
+<line x1="75.522" y1="22" x2="75.522" y2="114" />
+<line x1="101.493" y1="22" x2="101.493" y2="114" />
+<line x1="127.463" y1="22" x2="127.463" y2="114" />
+<line x1="153.433" y1="22" x2="153.433" y2="114" />
+<line x1="8" y1="31" x2="182" y2="31" />
+<line x1="8" y1="41.375" x2="182" y2="41.375" />
+<line x1="8" y1="51.75" x2="182" y2="51.75" />
+<line x1="8" y1="62.125" x2="182" y2="62.125" />
+<line x1="8" y1="72.5" x2="182" y2="72.5" />
+<line x1="8" y1="82.875" x2="182" y2="82.875" />
+<line x1="8" y1="93.25" x2="182" y2="93.25" />
+<line x1="8" y1="103.625" x2="182" y2="103.625" />
+</g>
+<text x="26.179" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">이름</text>
+<text x="59.94" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">팽이</text>
+<text x="88.507" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">1회</text>
+<text x="114.478" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">2회</text>
+<text x="140.448" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">3회</text>
+<text x="167.716" y="26.5" font-size="3.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">최고</text>
+<text x="99.493" y="36.188" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="46.563" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="56.938" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="67.313" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="77.688" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="88.063" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="98.438" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="99.493" y="108.813" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="36.188" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="46.563" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="56.938" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="67.313" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="77.688" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="88.063" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="98.438" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="125.463" y="108.813" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="36.188" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="46.563" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="56.938" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="67.313" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="77.688" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="88.063" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="98.438" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="151.433" y="108.813" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="36.188" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="46.563" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="56.938" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="67.313" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="77.688" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="88.063" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="98.438" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="180" y="108.813" font-size="2.6" dominant-baseline="central" text-anchor="end" fill="#6b7280">초</text>
+<text x="95" y="119" font-size="2.6" dominant-baseline="central" text-anchor="middle" fill="#6b7280">최고 기록은 영상으로 찍어 daddyscraft.com 팽이 랭킹에 올릴 수 있다</text>
+</g>
+<g id="pc-cut" fill="none" stroke="#000000" stroke-width="0.25" stroke-linecap="butt">
+<rect x="0.5" y="0.5" width="189" height="127" />
+</g>
+</svg>

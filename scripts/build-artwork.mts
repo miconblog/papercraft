@@ -16,6 +16,7 @@ import { ARTWORK as baseball } from '../src/assets/games/baseball/artwork/index.
 import { ARTWORK as dotToDot } from '../src/assets/games/dot-to-dot/artwork/index.ts';
 import { ARTWORK as golf } from '../src/assets/games/golf/artwork/index.ts';
 import { ARTWORK as soccer } from '../src/assets/games/soccer/artwork/index.ts';
+import { ARTWORK as spinningTop } from '../src/assets/games/spinning-top/artwork/index.ts';
 import { ARTWORK as worldTour } from '../src/assets/games/world-tour/artwork/index.ts';
 import { ARTWORK as yutNori } from '../src/assets/games/yut-nori/artwork/index.ts';
 
@@ -30,6 +31,7 @@ const ARTWORK_BY_GAME: Record<
   'yut-nori': yutNori,
   'dot-to-dot': dotToDot,
   golf,
+  'spinning-top': spinningTop,
 };
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..');

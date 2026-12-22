@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 자동 생성 파일. 고치려면 src/assets/games/soccer/artwork/ 를 고치고 `npm run artwork` 를 돌린다. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="198mm" height="198mm" viewBox="0 0 198 198" font-family="Noto Sans KR">
+<title>종이 팽이 · 경기장</title>
+<g id="pc-art">
+<circle cx="99" cy="99" r="86" fill="#f3efe6" stroke="#8a7f6a" stroke-width="0.6" />
+<circle cx="99" cy="99" r="68" fill="#ffffff" stroke="#8a7f6a" stroke-width="0.6" />
+<circle cx="99" cy="99" r="50" fill="#f3efe6" stroke="#8a7f6a" stroke-width="0.6" />
+<circle cx="99" cy="99" r="32" fill="#ffffff" stroke="#8a7f6a" stroke-width="0.6" />
+<circle cx="99" cy="99" r="14" fill="#f3efe6" stroke="#8a7f6a" stroke-width="0.6" />
+<circle cx="99" cy="99" r="86" fill="none" stroke="#1a1a1a" stroke-width="1" />
+<g stroke="#1a1a1a" stroke-width="0.35">
+<line x1="93.4" y1="99" x2="104.6" y2="99" />
+<line x1="99" y1="93.4" x2="99" y2="104.6" />
+</g>
+<text x="99" y="88.4" font-size="4.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#8a7f6a">5</text>
+<text x="99" y="76" font-size="4.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#8a7f6a">4</text>
+<text x="99" y="58" font-size="4.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#8a7f6a">3</text>
+<text x="99" y="40" font-size="4.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#8a7f6a">2</text>
+<text x="99" y="22" font-size="4.2" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#8a7f6a">1</text>
+<path d="M 19 5 L 5 5 L 5 19" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="square" />
+<path d="M 179 5 L 193 5 L 193 19" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="square" />
+<path d="M 19 193 L 5 193 L 5 179" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="square" />
+<path d="M 179 193 L 193 193 L 193 179" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="square" />
+<text x="99" y="6.4" font-size="2.6" dominant-baseline="central" text-anchor="middle" fill="#6b7280">놓은 순간부터 멈출 때까지 끊지 않고 · 네 모서리가 다 보이게</text>
+<text x="99" y="191.8" font-size="3.6" dominant-baseline="central" text-anchor="middle" font-weight="700" fill="#1a1a1a">종이 팽이 경기장</text>
+</g>
+</svg>

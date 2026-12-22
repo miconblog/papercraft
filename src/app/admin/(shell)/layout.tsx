@@ -8,6 +8,7 @@ import {
   pendingCommentCount,
 } from '@/lib/comments/comments';
 import { pendingMentionCount } from '@/lib/mentions/mentions';
+import { pendingRecordCount } from '@/lib/spin-records/records';
 
 /**
  * 관리자 화면 껍데기 (IDE-022)
@@ -27,6 +28,8 @@ import { pendingMentionCount } from '@/lib/mentions/mentions';
  *
  * 멘션 메뉴의 숫자도 같은 자리에서 같은 방식으로 센다(IDE-046). 승인을 기다리는
  * 것이 댓글과 똑같이 "사람이 눌러야 세상에 나가는 것"이다.
+ *
+ * 팽이 기록(IDE-047)도 같다 — 영상을 보고 승인해야 랭킹에 오른다.
  */
 export default async function AdminShellLayout({
   children,
@@ -36,9 +39,13 @@ export default async function AdminShellLayout({
   // 레이아웃은 문지기가 아니다 — 막는 것은 proxy 와 각 페이지다. 그래도 세션이
   // 없으면 묻지도 않는다. 로그인 전 요청마다 DB 를 두드릴 이유가 없다.
   const signedIn = hasAdminSession((await cookies()).get(ADMIN_COOKIE)?.value);
-  const [pendingComments, pendingMentions] = signedIn
-    ? await Promise.all([pendingCommentCount(), pendingMentionCount()])
-    : [0, 0];
+  const [pendingComments, pendingMentions, pendingSpinRecords] = signedIn
+    ? await Promise.all([
+        pendingCommentCount(),
+        pendingMentionCount(),
+        pendingRecordCount(),
+      ])
+    : [0, 0, 0];
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 md:flex-row md:gap-10 md:py-10">
@@ -47,6 +54,7 @@ export default async function AdminShellLayout({
           counts={{
             '/admin/comments': pendingComments,
             '/admin/mentions': pendingMentions,
+            '/admin/spin-records': pendingSpinRecords,
           }}
           countCap={PENDING_COUNT_CAP}
         />
